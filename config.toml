@@ -1,0 +1,15 @@
+site_title = "Fall 2026 – Advanced Greek – Eumenides, OT, Ion"
+tei_dir = "tei"
+commentary_dir = "commentary"
+output_dir = "output"
+base_url = ""
+
+# Uncomment and edit to override any of salpinx's bundled page or per-element
+# templates without touching Python -- drop a same-named file under this
+# directory (e.g. "templates/text_elements/note.html").
+# templates_dir = "templates"
+
+# Which TEI citeStructure unit to paginate at (e.g. "book", "scene", "card").
+# Defaults to the citeStructure marked n="chunk", or the next-to-deepest
+# level if none is marked.
+# chunk_unit = "book"

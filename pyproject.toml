@@ -1,0 +1,15 @@
+[project]
+name = "my-edition"
+version = "0.1.0"
+description = "A reading environment built with salpinx"
+requires-python = ">=3.12"
+dependencies = [
+    "salpinx",
+]
+
+# Not a distributable package -- just an environment for running `salpinx`.
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+salpinx = { git = "https://github.com/pletcher/salpinx.git", rev = "ef6132a23548e3431a529651740bc09bb7321d52" }
